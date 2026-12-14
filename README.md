@@ -78,7 +78,10 @@ Electric vehicles and charging systems · power systems and substations · elect
 
 ## Connect
 
+- Portfolio website: [naveerdhar.github.io](https://naveerdhar.github.io)
 - LinkedIn: [linkedin.com/in/naveerdhar-karri](https://www.linkedin.com/in/naveerdhar-karri/)
+- HackerRank: [hackerrank.com/profile/naveerdhar_1729](https://www.hackerrank.com/profile/naveerdhar_1729)
+- LeetCode: [leetcode.com/u/KARRI_NAVEERDHAR1729](https://leetcode.com/u/KARRI_NAVEERDHAR1729/)
 - Location: Kakinada, Andhra Pradesh, India
 
 ---
