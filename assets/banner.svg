@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-label="Naveerdhar Karri - Electrical and Electronics Engineering">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07182e"/><stop offset="0.6" stop-color="#0b2a4a"/><stop offset="1" stop-color="#07304d"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#3b82f6"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="280" fill="url(#bg)"/>
+  <g stroke="#22d3ee" stroke-opacity="0.18" stroke-width="1.5" fill="none">
+    <path d="M820 40 H1040 V110 H1140"/><path d="M860 240 H1020 V170 H1140"/>
+    <path d="M780 90 H930 V200"/><circle cx="820" cy="40" r="5" fill="#22d3ee"/><circle cx="860" cy="240" r="5" fill="#22d3ee"/>
+    <circle cx="1040" cy="110" r="5" fill="#3b82f6"/><circle cx="1020" cy="170" r="5" fill="#3b82f6"/>
+  </g>
+  <g fill="none" stroke="#22d3ee" stroke-opacity="0.55" stroke-width="3">
+    <circle cx="1010" cy="140" r="52"/><circle cx="1010" cy="140" r="34"/>
+  </g>
+  <path d="M1018 104 L990 146 H1008 L998 178 L1032 132 H1012 Z" fill="#facc15"/>
+  <rect x="64" y="52" width="72" height="5" rx="2.5" fill="url(#accent)"/>
+  <text x="64" y="112" font-family="Segoe UI, Arial, sans-serif" font-size="54" font-weight="700" fill="#ffffff">Naveerdhar Karri</text>
+  <text x="66" y="152" font-family="Segoe UI, Arial, sans-serif" font-size="24" fill="#a5f3fc">Electrical &amp; Electronics Engineering Student</text>
+  <text x="66" y="190" font-family="Segoe UI, Arial, sans-serif" font-size="19" fill="#cbd5e1">EV Technology  |  Power Systems  |  Engineering Design  |  Programming Fundamentals</text>
+  <text x="66" y="228" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#94a3b8">Pragati University  •  Kakinada, Andhra Pradesh, India</text>
+</svg>
